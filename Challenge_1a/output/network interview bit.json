@@ -1,38 +1,23 @@
 {
-  "title": "Untitled Document",
+  "title": "Contents",
   "outline": [
-    {
-      "level": "H2",
-      "text": "Networking Interview",
-      "page": 1
-    },
-    {
-      "level": "H2",
-      "text": "Questions",
-      "page": 1
-    },
     {
       "level": "H1",
       "text": "Contents",
       "page": 2
     },
     {
-      "level": "H3",
+      "level": "H2",
       "text": "Basic Networking Interview Questions",
       "page": 2
     },
     {
-      "level": "H3",
+      "level": "H2",
       "text": "Intermediate Interview Questions",
       "page": 2
     },
     {
-      "level": "H3",
-      "text": "Intermediate Interview Questions",
-      "page": 3
-    },
-    {
-      "level": "H3",
+      "level": "H2",
       "text": "Advanced Interview Questions",
       "page": 3
     },
@@ -42,29 +27,219 @@
       "page": 4
     },
     {
-      "level": "H3",
+      "level": "H2",
       "text": "Basic Networking Interview Questions",
       "page": 4
     },
     {
       "level": "H3",
+      "text": "1.\u00a0\u00a0\u00a0How are Network types classified?",
+      "page": 4
+    },
+    {
+      "level": "H3",
+      "text": "2.\u00a0\u00a0\u00a0Explain di\ufb00erent types of networks.",
+      "page": 5
+    },
+    {
+      "level": "H3",
+      "text": "3.\u00a0\u00a0\u00a0Explain LAN (Local Area Network)",
+      "page": 6
+    },
+    {
+      "level": "H3",
+      "text": "4.\u00a0\u00a0\u00a0Tell me something about VPN (Virtual Private Network)",
+      "page": 7
+    },
+    {
+      "level": "H3",
+      "text": "5.\u00a0\u00a0\u00a0What are the advantages of using a VPN?",
+      "page": 8
+    },
+    {
+      "level": "H3",
+      "text": "6.\u00a0\u00a0\u00a0What are the di\ufb00erent types of VPN?",
+      "page": 8
+    },
+    {
+      "level": "H3",
+      "text": "7.\u00a0\u00a0\u00a0What are nodes and links?",
+      "page": 9
+    },
+    {
+      "level": "H3",
+      "text": "8.\u00a0\u00a0\u00a0What is the network topology?",
+      "page": 10
+    },
+    {
+      "level": "H3",
+      "text": "9.\u00a0\u00a0\u00a0Define di\ufb00erent types of network topology",
+      "page": 10
+    },
+    {
+      "level": "H3",
+      "text": "10.\u00a0\u00a0\u00a0What is an IPv4 address? What are the di\ufb00erent classes of",
+      "page": 15
+    },
+    {
+      "level": "H3",
+      "text": "IPv4?",
+      "page": 15
+    },
+    {
+      "level": "H3",
+      "text": "11.\u00a0\u00a0\u00a0What are Private and Special IP addresses?",
+      "page": 16
+    },
+    {
+      "level": "H2",
       "text": "Intermediate Interview Questions",
       "page": 17
     },
     {
       "level": "H3",
+      "text": "12.\u00a0\u00a0\u00a0Describe the OSI Reference Model",
+      "page": 17
+    },
+    {
+      "level": "H3",
+      "text": "13.\u00a0\u00a0\u00a0Define the 7 di\ufb00erent layers of the OSI Reference Model",
+      "page": 17
+    },
+    {
+      "level": "H3",
+      "text": "14.\u00a0\u00a0\u00a0Describe the TCP/IP Reference Model",
+      "page": 20
+    },
+    {
+      "level": "H3",
+      "text": "15.\u00a0\u00a0\u00a0Define the 4 di\ufb00erent layers of the TCP/IP Reference Model",
+      "page": 20
+    },
+    {
+      "level": "H3",
+      "text": "16.\u00a0\u00a0\u00a0Di\ufb00erentiate OSI Reference Model with TCP/IP Reference",
+      "page": 21
+    },
+    {
+      "level": "H3",
+      "text": "Model",
+      "page": 21
+    },
+    {
+      "level": "H3",
+      "text": "17.\u00a0\u00a0\u00a0What are the HTTP and the HTTPS protocol?",
+      "page": 22
+    },
+    {
+      "level": "H3",
+      "text": "18.\u00a0\u00a0\u00a0What is the SMTP protocol?",
+      "page": 23
+    },
+    {
+      "level": "H3",
+      "text": "19.\u00a0\u00a0\u00a0What is the DNS?",
+      "page": 23
+    },
+    {
+      "level": "H3",
+      "text": "20.\u00a0\u00a0\u00a0What is the use of a router and how is it di\ufb00erent from a",
+      "page": 24
+    },
+    {
+      "level": "H3",
+      "text": "gateway?",
+      "page": 24
+    },
+    {
+      "level": "H2",
       "text": "Advanced Interview Questions",
       "page": 24
     },
     {
-      "level": "H1",
-      "text": "Links to More Interview",
-      "page": 34
+      "level": "H3",
+      "text": "21.\u00a0\u00a0\u00a0What is the TCP protocol?",
+      "page": 24
     },
     {
-      "level": "H1",
-      "text": "Questions",
-      "page": 34
+      "level": "H3",
+      "text": "22.\u00a0\u00a0\u00a0What is the UDP protocol?",
+      "page": 24
+    },
+    {
+      "level": "H3",
+      "text": "23.\u00a0\u00a0\u00a0Compare between TCP and UDP",
+      "page": 24
+    },
+    {
+      "level": "H3",
+      "text": "24.\u00a0\u00a0\u00a0What is the ICMP protocol?",
+      "page": 26
+    },
+    {
+      "level": "H3",
+      "text": "25.\u00a0\u00a0\u00a0What do you mean by the DHCP Protocol?",
+      "page": 26
+    },
+    {
+      "level": "H3",
+      "text": "26.\u00a0\u00a0\u00a0What is the ARP protocol?",
+      "page": 26
+    },
+    {
+      "level": "H3",
+      "text": "27.\u00a0\u00a0\u00a0What is the FTP protocol?",
+      "page": 27
+    },
+    {
+      "level": "H3",
+      "text": "28.\u00a0\u00a0\u00a0What is the MAC address and how is it related to NIC?",
+      "page": 27
+    },
+    {
+      "level": "H3",
+      "text": "29.\u00a0\u00a0\u00a0Di\ufb00erentiate the MAC address with the IP address",
+      "page": 27
+    },
+    {
+      "level": "H3",
+      "text": "30.\u00a0\u00a0\u00a0What is a subnet?",
+      "page": 28
+    },
+    {
+      "level": "H3",
+      "text": "31.\u00a0\u00a0\u00a0Compare the hub vs switch",
+      "page": 29
+    },
+    {
+      "level": "H3",
+      "text": "32.\u00a0\u00a0\u00a0What is the di\ufb00erence between the ipconfig and the ifconfig?",
+      "page": 30
+    },
+    {
+      "level": "H3",
+      "text": "33.\u00a0\u00a0\u00a0What is the firewall?",
+      "page": 31
+    },
+    {
+      "level": "H3",
+      "text": "34.\u00a0\u00a0\u00a0What are Unicasting, Anycasting, Multicasting and",
+      "page": 32
+    },
+    {
+      "level": "H3",
+      "text": "Broadcasting?",
+      "page": 32
+    },
+    {
+      "level": "H3",
+      "text": "35.\u00a0\u00a0\u00a0What happens when you enter google.com in the web",
+      "page": 32
+    },
+    {
+      "level": "H3",
+      "text": "browser?",
+      "page": 32
     }
   ]
 }

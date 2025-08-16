@@ -1,4 +1,3 @@
-
 import fitz
 import json
 import os
@@ -71,7 +70,10 @@ def extract_structure_single_pass(doc_path):
     return {"title": detected_title, "outline": outline}, len(doc)
 
 if __name__ == "__main__":
-    input_dir, output_dir = "/app/input", "/app/output"
+    # --- CORRECTED PATHS ---
+    input_dir, output_dir = "./input", "./output"
+    # -----------------------
+    
     os.makedirs(output_dir, exist_ok=True)
     pdf_files = [f for f in os.listdir(input_dir) if f.lower().endswith('.pdf')]
     

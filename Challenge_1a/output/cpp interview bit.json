@@ -1,5 +1,5 @@
 {
-  "title": "Untitled Document",
+  "title": "C++ Interview Questions",
   "outline": [
     {
       "level": "H2",
@@ -35,16 +35,6 @@
       "level": "H3",
       "text": "C++ Interview Questions For Experienced",
       "page": 18
-    },
-    {
-      "level": "H1",
-      "text": "Links to More Interview",
-      "page": 26
-    },
-    {
-      "level": "H1",
-      "text": "Questions",
-      "page": 26
     }
   ]
 }

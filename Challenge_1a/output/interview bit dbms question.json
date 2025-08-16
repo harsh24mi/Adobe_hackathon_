@@ -1,5 +1,5 @@
 {
-  "title": "Untitled Document",
+  "title": "DBMS Interview Questions",
   "outline": [
     {
       "level": "H2",
@@ -27,11 +27,6 @@
       "page": 2
     },
     {
-      "level": "H3",
-      "text": "Advanced DBMS Interview Questions",
-      "page": 3
-    },
-    {
       "level": "H1",
       "text": "Let's get Started",
       "page": 4
@@ -50,16 +45,6 @@
       "level": "H3",
       "text": "Advanced DBMS Interview Questions",
       "page": 17
-    },
-    {
-      "level": "H1",
-      "text": "Links to More Interview",
-      "page": 26
-    },
-    {
-      "level": "H1",
-      "text": "Questions",
-      "page": 26
     }
   ]
 }

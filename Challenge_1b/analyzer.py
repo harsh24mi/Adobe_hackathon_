@@ -11,7 +11,7 @@ from rich.console import Console
 from rich.table import Table
 
 console = Console()
-MODEL_PATH = '/app/model'
+MODEL_PATH = './model'
 
 def load_sections_from_outline(json_path, pdf_path):
     """Loads text content for each section defined in the outline JSON."""
@@ -40,12 +40,12 @@ def load_sections_from_outline(json_path, pdf_path):
             section_text = page_text[start_index:end_index].strip() if end_index != -1 else page_text[start_index:].strip()
 
         if section_text:
-             sections.append({
-                "doc": os.path.basename(pdf_path),
-                "title": heading["text"],
-                "page": heading["page"],
-                "full_text": section_text
-            })
+                sections.append({
+                    "doc": os.path.basename(pdf_path),
+                    "title": heading["text"],
+                    "page": heading["page"],
+                    "full_text": section_text
+                })
     return sections
 
 def refine_text(text, num_lines=3):
@@ -58,8 +58,11 @@ if __name__ == "__main__":
     parser.add_argument("--persona", required=True, help="User persona")
     parser.add_argument("--job", required=True, help="Job to be done")
     args = parser.parse_args()
-    input_dir = "/app/input"
-    output_dir = "/app/output"
+    
+    # --- CORRECTED PATHS ---
+    input_dir = "./input"
+    output_dir = "./output"
+    # -----------------------
 
     start_time = time.time()
     console.print("\n[bold green]--== Starting Round 1B: Document Intelligence Engine ==--[/bold green]")
